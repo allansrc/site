@@ -1,5 +1,28 @@
 # allansrc
 
+Site de palestrante de Allan Ramos, publicado em https://allansrc.com.br.
+
+## Estrutura
+
+- `public/`: o site atual, estático (HTML, CSS e JS, sem etapa de build).
+  - `public/data/talks.json`: fonte única das palestras, lugares, temas e eventos organizados.
+    Para adicionar uma palestra, inclua um item em `talks`; o mapa, os números e os filtros se atualizam sozinhos.
+- `old/`: o site anterior em Flutter, mantido como referência.
+
+## Rodar localmente
+
+```sh
+python3 -m http.server -d public 8000
+```
+
+Abra http://localhost:8000. Abrir o `index.html` direto do disco não funciona, porque o navegador bloqueia a leitura dos JSON.
+
+## Publicar
+
+O GitHub Pages serve o repositório `allansrc/allansrc.github.io` (branch `master`, raiz). Para publicar, copie o conteúdo de `public/` para a raiz daquele repositório e faça push. O `CNAME` e o `.nojekyll` já estão em `public/`.
+
+## Histórico de palestras (formato antigo)
+
 ### Talks
 
 | Title | Description | Location | Host | DateTime | In-Person | Tags | Links |

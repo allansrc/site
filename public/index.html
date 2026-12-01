@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Allan Ramos, palestrante de Flutter e Dart</title>
+  <meta name="description" content="Allan Ramos é engenheiro de software e palestrante de Flutter e Dart em João Pessoa. Veja as palestras, os lugares onde já falou e convide para o seu evento.">
+  <meta name="theme-color" content="#F2F6F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1D2C" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://allansrc.com.br/">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://allansrc.com.br/">
+  <meta property="og:title" content="Allan Ramos, palestrante de Flutter e Dart">
+  <meta property="og:description" content="Palestras sobre Flutter e Dart, de João Pessoa para o Brasil e para o mundo.">
+  <meta property="og:image" content="https://allansrc.com.br/img/allan.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@allansrc">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" href="data/talks.json" as="fetch" crossorigin>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Allan Ramos",
+    "url": "https://allansrc.com.br/",
+    "image": "https://allansrc.com.br/img/allan.jpg",
+    "jobTitle": "Engenheiro de software e palestrante",
+    "knowsAbout": ["Flutter", "Dart", "Desenvolvimento mobile", "Rust", "Fuchsia OS"],
+    "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"},
+    "sameAs": [
+      "https://www.linkedin.com/in/allanrt",
+      "https://www.youtube.com/@duckdevtv",
+      "https://medium.com/@allansrc",
+      "https://github.com/allansrc",
+      "https://www.twitter.com/allansrc"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-linkedin" viewBox="0 0 448 512"><path fill="currentColor" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 576 512"><path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></symbol>
+    <symbol id="i-medium" viewBox="0 0 640 512"><path fill="currentColor" d="M180.5,74.262C80.813,74.262,0,155.633,0,256S80.819,437.738,180.5,437.738,361,356.373,361,256,280.191,74.262,180.5,74.262Zm288.25,10.646c-49.845,0-90.245,76.619-90.245,171.095s40.406,171.1,90.251,171.1,90.251-76.619,90.251-171.1H559C559,161.5,518.6,84.908,468.752,84.908Zm139.506,17.821c-17.526,0-31.735,68.628-31.735,153.274s14.2,153.274,31.735,153.274S640,340.631,640,256C640,171.351,625.785,102.729,608.258,102.729Z"/></symbol>
+  </svg>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="nome">
+      <div class="who">
+        <img src="img/allan.jpg" alt="Foto de Allan Ramos" width="64" height="64">
+        <p>Consultor e engenheiro de software sênior<br>João Pessoa, Paraíba</p>
+      </div>
+      <h1 id="nome">Allan Ramos</h1>
+      <p class="lead">Palestrante de Flutter e Dart. Desde 2019 sai de João Pessoa, a cidade mais a leste das Américas, para falar em meetups, bootcamps e conferências pelo Brasil e em palcos online fora do país.</p>
+      <div class="tally" id="tally"></div>
+      <nav class="channels" aria-label="Onde acompanhar">
+        <a class="channel" href="https://medium.com/@allansrc" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-medium"/></svg>
+          <span><b>Ler o blog</b><small>Artigos no Medium</small></span>
+        </a>
+        <a class="channel" href="https://www.youtube.com/@duckdevtv" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-youtube"/></svg>
+          <span><b>Assistir no YouTube</b><small>Lives e palestras gravadas</small></span>
+        </a>
+        <a class="channel" href="https://www.linkedin.com/in/allanrt" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-linkedin"/></svg>
+          <span><b>Conectar no LinkedIn</b><small>Convites e contato</small></span>
+        </a>
+      </nav>
+    </section>
+
+    <section class="years" aria-labelledby="h-anos">
+      <h2 id="h-anos">Palestras por ano</h2>
+      <p class="sub">Cada quadrado é uma palestra. Toque num ano para filtrar ou num quadrado para ver a palestra no mapa.</p>
+      <div class="chart"><div class="cols" id="cols"></div></div>
+      <p class="peek" id="peek" aria-live="polite"></p>
+    </section>
+
+    <aside class="map" aria-label="Mapa das palestras">
+      <div class="globe-wrap">
+        <svg id="globe" viewBox="0 0 600 600" role="group" aria-label="Globo com as cidades onde Allan palestrou. Arraste para girar."></svg>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="mk p"></i>Presencial</span>
+        <span><i class="mk o"></i>Online, ligado à comunidade que organizou</span>
+      </div>
+      <p class="caption">Centro do mapa: João Pessoa, ao lado da Ponta do Seixas (34°47′ O), o ponto mais oriental das Américas. Arraste o globo para girar.</p>
+      <ul class="places" id="places" aria-label="Filtrar por lugar"></ul>
+    </aside>
+
+    <section class="archive" aria-labelledby="h-arq" id="arquivo">
+      <h2 id="h-arq">Todas as palestras</h2>
+      <div class="filters">
+        <div class="seg" role="group" aria-label="Formato" id="seg"></div>
+        <div class="chips" role="group" aria-label="Tema" id="chips"></div>
+      </div>
+      <div class="status" id="status" aria-live="polite"></div>
+      <div id="list"><p class="sub">Carregando palestras…</p></div>
+      <noscript><p class="sub">Ative o JavaScript para ver a lista de palestras e o mapa.</p></noscript>
+    </section>
+
+    <section class="org" aria-labelledby="h-org">
+      <h2 id="h-org">Eventos que organizei</h2>
+      <p class="sub">Como organizador ou co-organizador, com a comunidade GDG João Pessoa e parceiros.</p>
+      <ul class="events" id="events"></ul>
+    </section>
+
+    <section class="contact" aria-labelledby="h-contato" id="contato">
+      <h2 id="h-contato">Leve uma palestra para o seu evento</h2>
+      <p>Falo sobre Flutter em apps nativos, arquitetura para apps grandes, Dart com Rust via FFI, Fuchsia OS e IA no Flutter. Topo formato presencial, online, workshop ou bootcamp.</p>
+      <a class="cta" href="https://www.linkedin.com/in/allanrt" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-linkedin"/></svg>Convidar pelo LinkedIn
+      </a>
+      <div class="social">
+        <a href="https://medium.com/@allansrc" target="_blank" rel="noopener">Blog no Medium</a>
+        <a href="https://www.youtube.com/@duckdevtv" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://github.com/allansrc" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.twitter.com/allansrc" target="_blank" rel="noopener">X</a>
+      </div>
+      <p class="foot">© Allan Ramos</p>
+    </section>
+  </main>
+
+  <script src="vendor/d3-7.9.0.min.js" defer></script>
+  <script src="vendor/topojson-client-3.1.0.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
